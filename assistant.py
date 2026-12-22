@@ -38,7 +38,7 @@ class TechMartAssistant:
     @classmethod
     def from_settings(cls, settings: Settings):
         if not settings.api_key:
-            raise RuntimeError("GEMINI_API_KEY is missing. Add it to .env or to the Space secrets.")
+            raise RuntimeError("GEMINI_API_KEY is missing. Add it to .env or to the app secrets.")
         client = OpenAI(api_key=settings.api_key, base_url=settings.base_url)
         knowledge_base = KnowledgeBase(
             DocumentLoader(settings.docs_dir), Embedder(client, settings.embed_model)
