@@ -2,6 +2,10 @@
 
 A RAG chatbot over three fictional TechMart documents. It cites the file and section behind each answer, and says "I don't know" when the documents don't cover the question.
 
+**Live app:** <https://mehreen-techmart-assistant.streamlit.app>
+
+![Live app answering three questions](screenshots/live-app.jpg)
+
 ## Structure
 
 | Path | Class | Job |
